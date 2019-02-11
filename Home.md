@@ -1,7 +1,8 @@
 Welcome to the Space-Invaders-Demastered wiki!
 ***
 
-Classes
+[Classes](https://github.com/MrPicklePinosaur/Space-Invaders-Demastered/wiki/Classes)
+
 
 
 
